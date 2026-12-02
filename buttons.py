@@ -1,6 +1,7 @@
 ﻿from ipywidgets import widgets, Layout
 
-continuous_update = True
+# A 150 x 150 map takes ~0.4 s to compute: update when a slider is released
+continuous_update = False
 
 layout = Layout(width='50%', justify_content ='space-between',  align_content='space-around')
 
@@ -96,10 +97,17 @@ interface_button = widgets.Dropdown(
     layout=layout
 )
 
+model_button = widgets.Dropdown(
+    options=['Barnea (1987)', 'FLOWPATN 2.7'],
+    value='Barnea (1987)',
+    description='Model:',
+    layout=layout
+)
+
 # Pipe Roughness
 k_s_button = widgets.FloatSlider(
     min=0.0,
-    max=1.0,
+    max=0.01,
     value=1e-5,
     step=1e-6,
     continuous_update=continuous_update,

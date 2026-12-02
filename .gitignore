@@ -2,3 +2,4 @@
 *.pyc
 /out/**
 **/.ipynb_checkpoints/**
+.pixi/
