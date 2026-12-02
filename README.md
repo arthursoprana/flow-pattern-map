@@ -1,7 +1,7 @@
 # flow-pattern-map
 This repo contains a jupyter notebook with two-phase flow pattern map calculation based on the **FLOPATN - Flow Pattern Prediction and Plotting Computer Code**.
 
-![alt text](images/flow-pattern-map.png)
+![Flow-pattern map for air-water in a horizontal 0.1 m pipe](images/flow-pattern-map.png)
 
 The maps and predictions are computed by the Python package `flowpat`, which implements the Barnea (1987) unified model and replaces `external/Flowpat.exe`:
 
