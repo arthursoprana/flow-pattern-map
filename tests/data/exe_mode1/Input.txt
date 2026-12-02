@@ -1,0 +1,10 @@
+1          Mode 1-Transition Lines, 2-FlowPattern Prediction
+1000.0 rho_l
+0.001 mu_l
+0.07 sigma
+2.0 rho_g
+1e-05 mu_g
+0.1 D
+0.0 theta
+1e-05 ks
+1          Interface 1-Smooth, 2-Wavy
